@@ -15,47 +15,49 @@
   <section class="hero">
     <div class="hero-bg"></div>
     <div class="hero-overlay"></div>
-    <div class="hero-content container">
-      <div class="hero-badge">
-        South India's Premier Construction Expo
-      </div>
-      <p class="hero-tagline">Building the Future of Infrastructure</p>
-      <h1 class="hero-title">
-        ICONMEQ
-        <span>2027</span>
-      </h1>
-      <p class="hero-subtitle">
-        International Construction Machinery &amp; Equipment Expo &mdash;
-        Where India's Infrastructure Leaders, Buyers &amp; Innovators Connect
-      </p>
-      <div class="hero-meta">
-        <div class="hero-meta-item">
-          <i class="fa-solid fa-calendar-days"></i>
-          <span>7, 8 &amp; 9 May 2027</span>
+    <div class="hero-grid container">
+      <div class="hero-main-content">
+        <div>
+          <span class="hero-badge"> India's Premier Construction Machinery Expo</span>
+         
         </div>
-        <div class="hero-meta-divider"></div>
-        <div class="hero-meta-item">
-          <i class="fa-solid fa-location-dot"></i>
-          <span>Hall 2 &amp; 3, Chennai Trade Centre, Tamil Nadu</span>
+        <p class="hero-tagline">Building the Future of Infrastructure</p>
+        <h1 class="hero-title">
+          ICONMEQ
+          <span>2027</span>
+        </h1>
+        <p class="hero-subtitle">
+          International Construction Machinery &amp; Equipment Expo &mdash;
+          Where India's Infrastructure Leaders, Buyers &amp; Innovators Connect
+        </p>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <i class="fa-solid fa-calendar-days"></i>
+            <span>7, 8 &amp; 9 May 2027</span>
+          </div>
+          <div class="hero-meta-divider"></div>
+          <div class="hero-meta-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Hall 2 &amp; 3, Chennai Trade Centre, Tamil Nadu</span>
+          </div>
         </div>
-        <div class="hero-meta-divider"></div>
-        <div class="hero-meta-item">
-          <i class="fa-solid fa-building-columns"></i>
-          <span>Organised by Fair Connects India (FCI)</span>
+        <div class="hero-actions">
+          <a href="exhibitors.html" class="btn btn-primary">
+            <i class="fa-solid fa-store"></i> Book Your Stall
+          </a>
+          <a href="visitors.html" class="btn btn-outline-white">
+            <i class="fa-solid fa-ticket"></i> Visit Expo
+          </a>
+          <a href="contact.html" class="btn btn-outline-white">
+            <i class="fa-solid fa-handshake"></i> Sponsor Now
+          </a>
         </div>
+        <div class="hero-stats" id="heroStats"></div>
       </div>
-      <div class="hero-actions">
-        <a href="exhibitors.html" class="btn btn-primary">
-          <i class="fa-solid fa-store"></i> Book Your Stall
-        </a>
-        <a href="visitors.html" class="btn btn-outline-white">
-          <i class="fa-solid fa-ticket"></i> Visit Expo
-        </a>
-        <a href="contact.html" class="btn btn-outline-white">
-          <i class="fa-solid fa-handshake"></i> Sponsor Now
-        </a>
+      <div class="hero-organiser-card">
+        <div class="hero-organiser-card-title"><span>Event</span> Organized By</div>
+        <img src="assets/logo.png" alt="Organiser Logo" class="hero-organiser-card-logo" />
       </div>
-      <div class="hero-stats" id="heroStats"></div>
     </div>
     <!-- <div class="hero-scroll">
       <div class="hero-scroll-line"></div>
@@ -64,7 +66,7 @@
   </section>
 
   <!-- ======================== HIGHLIGHTS STRIP ======================== -->
-  <div id="highlights"></div>
+  <!-- <div id="highlights"></div> -->
 
   <!-- ======================== VISION & MISSION ======================== -->
   <section class="section bg-white">
@@ -82,7 +84,7 @@
   </section>
 
   <!-- ======================== STATS ======================== -->
-  <div id="statsSection"></div>
+  <!-- <div id="statsSection"></div> -->
 
   <!-- ======================== ABOUT SPLIT SECTION ======================== -->
   <section class="section bg-gray">
@@ -176,8 +178,8 @@
   <script src="js/main.js"></script>
   <script>
     document.getElementById("navbar").innerHTML = renderNavbar("home");
-    document.getElementById("highlights").innerHTML = renderHighlights();
-    document.getElementById("statsSection").innerHTML = renderStats();
+    // document.getElementById("highlights").innerHTML = renderHighlights();
+    // document.getElementById("statsSection").innerHTML = renderStats();
     document.getElementById("segmentBanner").innerHTML = renderSegmentBanner();
     document.getElementById("discoverCards").innerHTML = renderDiscoverCards();
     document.getElementById("footer").innerHTML = renderFooter();

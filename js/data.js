@@ -34,7 +34,7 @@ const HERO_STATS = [
 
 const EVENT_HIGHLIGHTS = [
   { icon: "fa-solid fa-caravan", title: "Live Machinery", desc: "Heavy equipment in action" },
-  { icon: "fa-solid fa-robot", title: "Smart Construction", desc: "Tech-driven build solutions" },
+  { icon: "fa-solid fa-robot", title: "Smart Construction & AI", desc: "Tech-driven build solutions" },
   { icon: "fa-solid fa-leaf", title: "Green Building Zone", desc: "Sustainable construction" },
   { icon: "fa-solid fa-city", title: "Infrastructure Showcase", desc: "Mega project displays" },
   { icon: "fa-solid fa-handshake", title: "B2B Matchmaking", desc: "Verified buyer meetings" },
@@ -186,79 +186,79 @@ const DISCOVER_ITEMS = [
 const EXHIBITOR_PROFILES = [
   {
     num: "01",
-    img: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&fit=crop&q=80",
+    img: "assets/category1.jpg",
     title: "Earthmoving & Heavy Machinery",
     tags: ["Excavators", "Backhoe Loaders", "Bulldozers", "Wheel Loaders", "Motor Graders"],
   },
   {
     num: "02",
-    img: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&fit=crop&q=80",
+    img: "assets/category2.jpg",
     title: "Material Handling Equipment",
     tags: ["Tower Cranes", "Mobile Cranes", "Forklifts", "Hoists & Lifts", "Conveyors"],
   },
   {
     num: "03",
-    img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&fit=crop&q=80",
+    img: "assets/category3.jpg",
     title: "Concrete & Road Construction",
     tags: ["Batching Plants", "Transit Mixers", "Concrete Pumps", "Pavers", "Road Rollers", "Asphalt Plants"],
   },
   {
     num: "04",
-    img: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&fit=crop&q=80",
+    img: "assets/category4.jpg",
     title: "Construction Tools & Small Equipment",
     tags: ["Power Tools", "Cutting & Drilling", "Welding Equipment", "Hand Tools"],
   },
   {
     num: "05",
-    img: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&fit=crop&q=80",
+    img: "assets/category5.jpg",
     title: "Mining & Quarry Equipment",
     tags: ["Crushers", "Screening Plants", "Drilling Equipment", "Mining Loaders"],
   },
   {
     num: "06",
-    img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&fit=crop&q=80",
+    img: "assets/category6.jpg",
     title: "Lifting & Access Equipment",
     tags: ["Scissor Lifts", "Boom Lifts", "Aerial Work Platforms"],
   },
   {
     num: "07",
-    img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&fit=crop&q=80",
+    img: "assets/category7.jpg",
     title: "Construction Vehicles",
     tags: ["Tipper Trucks", "Dumpers", "Cement Carriers"],
   },
   {
     num: "08",
-    img: "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=600&fit=crop&q=80",
+    img: "assets/category8.jpg",
     title: "Spare Parts & Components",
     tags: ["Hydraulic Systems", "Engine Parts", "Filters", "Tyres", "Lubricants"],
   },
   {
     num: "09",
-    img: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&fit=crop&q=80",
+    img: "assets/category9.jpg",
     title: "Automation & Smart Construction",
     tags: ["IoT Machinery Monitoring", "GPS Tracking", "AI & Automation", "BIM Software"],
   },
   {
     num: "10",
-    img: "https://images.unsplash.com/photo-1487956382158-bb926046304a?w=600&fit=crop&q=80",
+    img: "assets/category10.jpg",
     title: "Safety & PPE Equipment",
     tags: ["Helmets & Gloves", "Safety Shoes", "Fall Protection", "Site Safety Systems"],
   },
   {
     num: "11",
-    img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&fit=crop&q=80",
+    img: "assets/category11.jpg",
     title: "Rental & Leasing Companies",
     tags: ["Equipment Rental", "Fleet Management"],
   },
   {
     num: "12",
-    img: "https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=600&fit=crop&q=80",
+    img: "assets/category12.jpg",
     title: "Finance & Insurance Providers",
     tags: ["NBFCs & Banks", "Equipment Financing", "Leasing Companies", "Insurance"],
   },
   {
     num: "13",
-    img: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&fit=crop&q=80",
+    img: "assets/category13.jpg",
     title: "Service & Maintenance",
     tags: ["AMC Companies", "Equipment Repair", "Spare Parts Distribution"],
   },
@@ -372,8 +372,8 @@ const WHY_ATTEND = [
 const CONTACT_INFO = [
   {
     icon: "fa-solid fa-location-dot",
-    title: "Venue",
-    text: "Hall 2 & 3, Chennai Trade Centre, Nandambakkam, Chennai - 600089, Tamil Nadu, India",
+    title: "Venue & Dates",
+    text: `Hall 2 & 3, Chennai Trade Centre, Nandambakkam, Chennai - 600089, Tamil Nadu, India<br><span style="display:inline-block;margin-top:8px;"><i class='fa-solid fa-calendar-days' style='margin-right:6px;color:#e0370e;'></i>7, 8 & 9 May 2027</span>`,
   },
   {
     icon: "fa-solid fa-envelope",
@@ -393,11 +393,7 @@ const CONTACT_INFO = [
     text: "www.iconmeq.in",
     link: "https://www.iconmeq.in",
   },
-  {
-    icon: "fa-solid fa-calendar-days",
-    title: "Event Dates",
-    text: "7, 8 & 9 May 2027",
-  },
+  // Removed separate Event Dates card
 ];
 
 const FOOTER_LINKS = {

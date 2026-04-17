@@ -115,13 +115,8 @@ function renderFooter() {
         </div>
       </div>
       <div class="footer-bottom">
-        <div class="container" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; width:100%;">
+        <div style="display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px; width:100%;padding: 0 2rem">
           <p>&copy; 2027 ICONMEQ. Organised by <a href="#">Fair Connects India (FCI)</a>. All rights reserved.</p>
-          <div class="footer-bottom-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms & Conditions</a>
-            <a href="#">Refund Policy</a>
-          </div>
         </div>
       </div>
     </footer>
@@ -175,9 +170,9 @@ function renderSegmentBanner() {
     `<span class="${i % 3 === 1 ? "highlight" : ""}">${seg}</span>`
   ).join("<span style='color:rgba(224,55,14,0.4)'>&#x2022;</span>");
   return `
-    <div class="segment-banner">
+    <marquee class="segment-banner">
       <div class="segment-text-scroll">${items}</div>
-    </div>
+    </marquee>
   `;
 }
 
@@ -305,9 +300,13 @@ function renderDiscoverCards() {
 /* ---- Contact Info ---- */
 function renderContactInfo() {
   const items = CONTACT_INFO.map(c => {
-    const content = c.link
-      ? `<a href="${c.link}">${c.text}</a>`
-      : `<span>${c.text}</span>`;
+    let content;
+    if (c.link) {
+      content = `<a href="${c.link}">${c.text}</a>`;
+    } else {
+      // Allow HTML for venue+date
+      content = `<span>${c.text}</span>`;
+    }
     return `
       <div class="contact-info-item fade-up">
         <div class="contact-info-icon"><i class="${c.icon}"></i></div>

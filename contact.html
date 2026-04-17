@@ -15,7 +15,7 @@
   <div id="pageHeader"></div>
 
   <!-- ======================== CONTACT SECTION ======================== -->
-  <section class="section bg-white">
+  <!-- <section class="section bg-white">
     <div class="container">
       <div class="text-center fade-up">
         <span class="section-tag">Get in Touch</span>
@@ -73,7 +73,7 @@
         </div>
       </div>
     </div>
-  </section>
+  </section> -->
 
   <!-- ======================== QUICK ENQUIRY TYPES ======================== -->
   <section class="section-sm bg-gray">
@@ -127,7 +127,7 @@
       </div>
       <div class="map-wrap fade-up">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.0!2d80.1!3d13.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5260f2b98fa8a1%3A0x3bf32adf88063c55!2sChennai%20Trade%20Centre!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+          src="https://www.google.com/maps?q=13.0147579,80.1909526&z=17&output=embed"
           allowfullscreen=""
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
@@ -146,7 +146,7 @@
   </section>
 
   <!-- ======================== SOCIAL LINKS ======================== -->
-  <section class="section-sm bg-gray">
+  <!-- <section class="section-sm bg-gray">
     <div class="container text-center fade-up">
       <span class="section-tag">Stay Connected</span>
       <h2 class="section-title" style="margin-top:6px;">Follow <span>ICONMEQ</span></h2>
@@ -154,7 +154,7 @@
       <p class="section-desc">Get the latest updates, exhibitor announcements, and event news across our social channels.</p>
       <div style="display:flex; justify-content:center; gap:16px; margin-top:30px; flex-wrap:wrap;" id="socialLinks"></div>
     </div>
-  </section>
+  </section> -->
 
   <!-- ======================== FOOTER ======================== -->
   <div id="footer"></div>
@@ -172,13 +172,13 @@
       bgImage: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1600&q=80",
     });
 
-    document.getElementById("contactInfo").innerHTML = renderContactInfo();
+    // document.getElementById("contactInfo").innerHTML = renderContactInfo();
 
-    document.getElementById("socialLinks").innerHTML = SOCIAL_LINKS.map(s => `
-      <a href="${s.href}" class="btn btn-outline" style="gap:10px; min-width:160px; justify-content:center;">
-        <i class="${s.icon}"></i> ${s.label}
-      </a>
-    `).join("");
+    // document.getElementById("socialLinks").innerHTML = SOCIAL_LINKS.map(s => `
+    //   <a href="${s.href}" class="btn btn-outline" style="gap:10px; min-width:160px; justify-content:center;">
+    //     <i class="${s.icon}"></i> ${s.label}
+    //   </a>
+    // `).join("");
 
     document.getElementById("footer").innerHTML = renderFooter();
   </script>
