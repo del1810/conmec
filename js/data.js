@@ -151,32 +151,32 @@ const FUTURE_TRENDS = [
 
 const DISCOVER_ITEMS = [
   {
-    img: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&fit=crop&q=80",
+    img: "assets/con-machines 3.jpg",
     title: "Live Machinery Demos",
     desc: "Heavy equipment & machinery in action",
   },
   {
-    img: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&fit=crop&q=80",
+    img: "assets/cranes 4.jpg",
     title: "Next-Gen Equipment",
     desc: "Latest excavators, loaders & cranes",
   },
   {
-    img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&fit=crop&q=80",
+    img: "assets/asphalt batching plant.jpg",
     title: "Smart Construction",
     desc: "AI, IoT & BIM driven build solutions",
   },
   {
-    img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&fit=crop&q=80",
+    img: "assets/industry-network.jpg",
     title: "Industry Networking",
     desc: "Connect with 15,000+ professionals",
   },
   {
-    img: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&fit=crop&q=80",
+    img: "assets/buildings.jpg",
     title: "Infrastructure Showcase",
     desc: "Mega project innovations on display",
   },
   {
-    img: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&fit=crop&q=80",
+    img: "assets/b2bmatch.jpg",
     title: "B2B Matchmaking",
     desc: "Verified buyer meetings & deals",
   },
