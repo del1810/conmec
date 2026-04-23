@@ -37,8 +37,7 @@ function renderNavbar(activePage = "home") {
     <nav class="navbar" id="mainNav">
       <div class="nav-inner">
         <a href="index.html" class="nav-logo">
-          <span class="nav-logo-title">ICONMEQ</span>
-          <span class="nav-logo-sub">Construction Machinery Expo</span>
+          <span class="nav-logo-title"><img src="assets/logo_iconmeq.png" alt="ICONMEQ Logo"/></span>
         </a>
         <div class="nav-right">
           <div class="nav-links">${links}</div>
@@ -73,7 +72,7 @@ function renderFooter() {
       <div class="container">
         <div class="footer-top">
           <div>
-            <div class="footer-brand-title">ICONMEQ</div>
+            <div class="footer-brand-title" style="width: 175px;"><img src="assets/logo_iconmeq.png" alt="ICONMEQ Logo"/></div>
             <div class="footer-brand-sub">International Construction Machinery &amp; Equipment Expo</div>
             <p class="footer-desc">
               South India's most powerful B2B platform for the construction machinery industry.
