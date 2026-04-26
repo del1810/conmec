@@ -72,7 +72,7 @@ function renderFooter() {
       <div class="container">
         <div class="footer-top">
           <div>
-            <div class="footer-brand-title" style="width: 175px;"><img src="assets/logo_iconmeq.png" alt="ICONMEQ Logo"/></div>
+            <div class="footer-brand-title" style="width: 175px; border-radius: 6px; background: white;transition: background 0.3s ease; margin-bottom: 30px;"><img src="assets/logo_iconmeq.png" alt="ICONMEQ Logo"/></div>
             <div class="footer-brand-sub">International Construction Machinery &amp; Equipment Expo</div>
             <p class="footer-desc">
               South India's most powerful B2B platform for the construction machinery industry.
@@ -115,7 +115,7 @@ function renderFooter() {
       </div>
       <div class="footer-bottom">
         <div style="display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px; width:100%;padding: 0 2rem">
-          <p>&copy; 2027 ICONMEQ. Organised by <a href="#">Fair Connects India (FCI)</a>. All rights reserved.</p>
+          <p>&copy; 2027 ICONMEQ. Organised by <a href="https://www.fairconnects.in" target="_blank">Fair Connects India (FCI)</a>. All rights reserved.</p>
         </div>
       </div>
     </footer>
