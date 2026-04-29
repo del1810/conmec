@@ -8,7 +8,7 @@ function renderAlertBar() {
   return `
     <div class="alert-bar">
       <i class="fa-solid fa-calendar-star" style="margin-right:8px;"></i>
-      <strong>ICONMEQ 2027</strong> &nbsp;|&nbsp; 7, 8 &amp; 9 May 2027 &nbsp;|&nbsp;
+      <strong>ICONMEQ 2027</strong> &nbsp;|&nbsp; 14, 15 & 16, May 2027 &nbsp;|&nbsp;
       Chennai Trade Centre, Tamil Nadu &nbsp;&mdash;&nbsp;
       <a href="exhibitors.html">Book Your Stall</a> &nbsp;|&nbsp;
       <a href="visitors.html">Register as Visitor</a>
@@ -31,7 +31,7 @@ function renderNavbar(activePage = "home") {
   return `
     <div class="alert-bar">
       <i class="fa-solid fa-circle-info" style="margin-right:8px;"></i>
-      <strong>ICONMEQ 2027</strong> &nbsp;|&nbsp; May 7–9, 2027 &nbsp;|&nbsp; Chennai Trade Centre &nbsp;&mdash;&nbsp;
+      <strong>ICONMEQ 2027</strong> &nbsp;|&nbsp; May 14, 15 & 16, 2027 &nbsp;|&nbsp; Chennai Trade Centre &nbsp;&mdash;&nbsp;
       <a href="exhibitors.html">Book Your Stall</a> &nbsp;|&nbsp; <a href="visitors.html">Register as Visitor</a>
     </div>
     <nav class="navbar" id="mainNav">
@@ -80,7 +80,7 @@ function renderFooter() {
             </p>
             <div class="footer-event-badge">
               <i class="fa-solid fa-calendar-days" style="margin-right:6px;"></i>
-              May 7–9, 2027 &nbsp;|&nbsp; Chennai Trade Centre
+              May 14, 15 & 16, 2027 &nbsp;|&nbsp; Chennai Trade Centre
             </div>
             <div class="footer-socials" style="margin-top:20px;">${socials}</div>
           </div>
@@ -100,7 +100,7 @@ function renderFooter() {
             </div>
             <div class="footer-contact-item">
               <i class="fa-solid fa-phone"></i>
-              <a href="tel:+919876543210">+91 98765 43210</a>
+              <a href="tel:+919500070800">+91 95000 70800</a>
             </div>
             <div class="footer-contact-item">
               <i class="fa-solid fa-location-dot"></i>

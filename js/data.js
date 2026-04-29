@@ -7,12 +7,12 @@ const SITE = {
   name: "ICONMEQ",
   fullName: "International Construction Machinery & Equipment Expo",
   tagline: "Building the Future of Infrastructure",
-  dates: "7, 8 & 9 May 2027",
+  dates: "14, 15 & 16 May 2027",
   venue: "Hall 2 & 3, Chennai Trade Centre, Chennai, Tamil Nadu, India",
   organizer: "Fair Connects India (FCI)",
   email: "info@iconmeq.in",
   website: "www.iconmeq.in",
-  phone: "+91 98765 43210",
+  phone: "+91 95000 70800",
   address: "Chennai Trade Centre, Nandambakkam, Chennai - 600089, Tamil Nadu",
 };
 
@@ -64,7 +64,7 @@ const KEY_STATS = [
   { num: "200+", label: "Exhibitors", sub: "Target" },
   { num: "15,000+", label: "Trade Visitors", sub: "Expected" },
   { num: "10+", label: "Countries", sub: "Represented" },
-  { num: "3", label: "Days", sub: "May 7–9, 2027" },
+  { num: "3", label: "Days", sub: "May 14, 15 & 16, 2027" },
 ];
 
 const ABOUT_POINTS = [
@@ -373,7 +373,7 @@ const CONTACT_INFO = [
   {
     icon: "fa-solid fa-location-dot",
     title: "Venue & Dates",
-    text: `Hall 2 & 3, Chennai Trade Centre, Nandambakkam, Chennai - 600089, Tamil Nadu, India<br><span style="display:inline-block;margin-top:8px;"><i class='fa-solid fa-calendar-days' style='margin-right:6px;color:#e0370e;'></i>7, 8 & 9 May 2027</span>`,
+    text: `Hall 2 & 3, Chennai Trade Centre, Nandambakkam, Chennai - 600089, Tamil Nadu, India<br><span style="display:inline-block;margin-top:8px;"><i class='fa-solid fa-calendar-days' style='margin-right:6px;color:#e0370e;'></i>14, 15 & 16 May 2027</span>`,
   },
   {
     icon: "fa-solid fa-envelope",
@@ -384,8 +384,8 @@ const CONTACT_INFO = [
   {
     icon: "fa-solid fa-phone",
     title: "Phone",
-    text: "+91 98765 43210",
-    link: "tel:+919876543210",
+    text: "+91 95000 70800",
+    link: "tel:+919500070800",
   },
   {
     icon: "fa-solid fa-globe",
